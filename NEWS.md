@@ -1,3 +1,16 @@
+# WorldFloraFast 1.0.9
+
+* Preparation for CRAN; no change in matching results.
+* The help pages no longer contain the garbled text of the encoding examples, which
+  stopped the PDF manual from building; the example is now written with Unicode
+  escapes (`"Citrus \u221a\u00f3 aurantium"` gives "Citrus × aurantium").
+* The web address pattern in the help of `WFO.url()` is shown as code, so that
+  `<taxonID>` is no longer read as an HTML tag.
+* `WFO.browse()` reports what it matched with `message()` instead of `cat()`, so that
+  the report can be suppressed with `suppressMessages()`.
+* `DESCRIPTION` no longer contains the fields `Packaged`, `Author` and `Maintainer`,
+  which `R CMD build` generates (`Author` and `Maintainer` from `Authors@R`).
+
 # WorldFloraFast 1.0.8 (pre-release)
 
 * `WFO.one()` is much faster for large inventories with repeated names: records with the

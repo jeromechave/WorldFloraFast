@@ -98,8 +98,8 @@ returns.}
 
 \item{spec.name.fix.encoding}{If \code{TRUE} (default), repair names garbled by
 a wrong character encoding (UTF-8 text read as Mac Roman or Windows-1252,
-up to four times: "Abies holoph‚Äö√..." gives "Abies
-holophylla", "Citrus √ó aurantium" gives "Citrus × aurantium"), and
+up to four times: \code{"Citrus \\u221a\\u00f3 aurantium"} gives "Citrus ×
+aurantium", and "Abies holophylla" garbled several times is restored), and
 replace Cyrillic letters that look like Latin ones in names that also
 contain Latin letters. Accented text
 ("Allemão") is not changed. \code{FALSE} gives the results of WorldFlora.}

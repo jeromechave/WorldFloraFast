@@ -64,7 +64,7 @@ as those of bryophytes (WorldFlora returned \code{"bryophytes"} for families in
 a list kept in its code).
 
 \code{WFO.url()}: a character vector of web addresses, as in WorldFlora
-("http://worldfloraonline.org/taxon/\if{html}{\out{<taxonID>}}"; \code{NA} for unmatched
+(\code{"http://worldfloraonline.org/taxon/<taxonID>"}; \code{NA} for unmatched
 records).
 }
 \description{
