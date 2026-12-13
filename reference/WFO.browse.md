@@ -103,7 +103,8 @@ are not in this table, such as those of bryophytes (WorldFlora returned
 `"bryophytes"` for families in a list kept in its code).
 
 `WFO.url()`: a character vector of web addresses, as in WorldFlora
-("http://worldfloraonline.org/taxon/"; `NA` for unmatched records).
+(`"http://worldfloraonline.org/taxon/<taxonID>"`; `NA` for unmatched
+records).
 
 ## Details
 
