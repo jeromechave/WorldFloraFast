@@ -93,7 +93,7 @@
 #'   a list kept in its code).
 #'
 #'   `WFO.url()`: a character vector of web addresses, as in WorldFlora
-#'   ("http://worldfloraonline.org/taxon/<taxonID>"; `NA` for unmatched
+#'   (`"http://worldfloraonline.org/taxon/<taxonID>"`; `NA` for unmatched
 #'   records).
 #' @seealso [WFO.match()], [vascular.families]
 #' @export
@@ -133,7 +133,7 @@ WFO.browse <- function(
       .browse.columns,
       with = FALSE
     ]
-    cat("Results are a list of all families\n")
+    message("Results are a list of all families")
   } else {
     found <- WFO.one(WFO.match(
       taxon,
@@ -143,9 +143,8 @@ WFO.browse <- function(
     ))
     if (nrow(found) == 0) stop("no matches found")
     rank.found <- rank.of(found$taxonRank)
-    cat("Submitted name ", taxon, " was matched with: ", found$scientificName,
-      " of taxonRank: ", found$taxonRank, "\n",
-      sep = ""
+    message("Submitted name ", taxon, " was matched with: ", found$scientificName,
+      " of taxonRank: ", found$taxonRank
     )
 
     if (rank.found %in% species.ranks) {
