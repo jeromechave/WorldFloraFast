@@ -62,7 +62,7 @@ The path of the backbone file (invisibly), with attributes \code{version},
 }
 \description{
 Downloads the latest \code{classification.csv} of the World Flora Online (WFO)
-Plant List from Zenodo (\url{https://zenodo.org/records/18007552} and its newer
+Plant List from Zenodo (\doi{10.5281/zenodo.18007552} and its newer
 versions), unless a copy is already present. Downloads are verified with the
 published MD5 checksum and retried with exponential back-off.
 }

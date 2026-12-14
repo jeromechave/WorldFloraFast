@@ -33,6 +33,12 @@ All other examples run on the small backbone extracts shipped in data/.
 
 ## Test environments
 
-* Ubuntu 24.04, R 4.3.3 (local)
-* (to add before submission: win-builder R-devel and R-release, R-hub or
-  GitHub Actions on macOS)
+* local: Ubuntu 24.04, R 4.3.3
+* win-builder: R-devel (2026-12-12 r91071) and R-release (4.6.2)
+
+The macOS builder returned "502 Bad Gateway" and could not be used; the package
+has no compiled code.
+
+On win-builder R-release, the URL check of the Zenodo record of the backbone
+timed out. The help page now gives the record by its DOI
+(10.5281/zenodo.18007552), which resolves to the same Zenodo record.
