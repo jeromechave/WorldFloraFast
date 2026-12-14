@@ -20,6 +20,11 @@
 - `DESCRIPTION` no longer contains the fields `Packaged`, `Author` and
   `Maintainer`, which `R CMD build` generates (`Author` and `Maintainer`
   from `Authors@R`).
+- The help of
+  [`WFO.download()`](https://jeromechave.github.io/WorldFloraFast/reference/WFO.download.md)
+  refers to the Zenodo record of the backbone by its DOI
+  (`\doi{10.5281/zenodo.18007552}`) instead of its web address, which
+  timed out in the URL checks of CRAN.
 
 ## WorldFloraFast 1.0.8 (pre-release)
 

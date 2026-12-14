@@ -1,8 +1,9 @@
 # Download the World Flora Online taxonomic backbone
 
 Downloads the latest `classification.csv` of the World Flora Online
-(WFO) Plant List from Zenodo (<https://zenodo.org/records/18007552> and
-its newer versions), unless a copy is already present. Downloads are
+(WFO) Plant List from Zenodo
+([doi:10.5281/zenodo.18007552](https://doi.org/10.5281/zenodo.18007552)
+and its newer versions), unless a copy is already present. Downloads are
 verified with the published MD5 checksum and retried with exponential
 back-off.
 
